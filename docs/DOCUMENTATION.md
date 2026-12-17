@@ -94,7 +94,7 @@ seq 200
 ```
 
 Nothing else changes: `animfetch --pin` in your [shell
-startup](#in-your-shell-startup) now opens the split by itself, and `animfetch
+startup](../README.md#in-your-shell-startup) now opens the split by itself, and `animfetch
 --unpin` closes it.
 
 ### How the split behaves
