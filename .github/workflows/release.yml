@@ -147,7 +147,7 @@ jobs:
           Any Linux or macOS, prebuilt binary, no Rust needed:
 
           ```sh
-          curl -fsSL https://raw.githubusercontent.com/Andrew-Velox/animfetch/main/install.sh | sh
+          curl -fsSL https://raw.githubusercontent.com/Axenith/animfetch/main/install.sh | sh
           ```
 
           ## Binaries

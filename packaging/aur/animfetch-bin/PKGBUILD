@@ -10,7 +10,7 @@ pkgver=0.3.1
 pkgrel=1
 pkgdesc='Animated system fetch that stays pinned above your shell while you work'
 arch=('x86_64' 'aarch64')
-url='https://github.com/Andrew-Velox/animfetch'
+url='https://github.com/Axenith/animfetch'
 license=('MIT')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")

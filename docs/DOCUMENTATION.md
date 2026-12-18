@@ -393,7 +393,7 @@ Optional. Copy [`config.example.toml`][example] to
 `~/.config/animfetch/config.toml`. Every key is optional, and a malformed file
 falls back to defaults.
 
-[example]: https://github.com/Andrew-Velox/animfetch/blob/main/config.example.toml
+[example]: https://github.com/Axenith/animfetch/blob/main/config.example.toml
 
 ### Info styles
 

@@ -32,7 +32,7 @@
 
             meta = {
               description = "Animated system information fetch tool";
-              homepage = "https://github.com/Andrew-Velox/animfetch";
+              homepage = "https://github.com/Axenith/animfetch";
               license = pkgs.lib.licenses.mit;
               mainProgram = "animfetch";
             };

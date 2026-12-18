@@ -4,7 +4,7 @@
 # Downloads a prebuilt binary, so this needs no Rust toolchain and no
 # compiler. Linux and macOS.
 #
-#   curl -fsSL https://raw.githubusercontent.com/Andrew-Velox/animfetch/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Axenith/animfetch/main/install.sh | sh
 #
 # Environment:
 #   ANIMFETCH_VERSION   tag to install, e.g. v0.1.0 (default: latest release)
@@ -13,7 +13,7 @@
 
 set -eu
 
-REPO=Andrew-Velox/animfetch
+REPO=Axenith/animfetch
 
 die() {
 	printf 'animfetch: %s\n' "$*" >&2

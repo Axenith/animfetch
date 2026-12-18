@@ -6,11 +6,11 @@ the screen while your prompt and command output scroll below it. Linux and
 macOS.
 
 
-[![version](https://img.shields.io/github/v/release/Andrew-Velox/animfetch?color=5cd5fb&style=flat-square)](https://github.com/Andrew-Velox/animfetch/releases)
-[![stars](https://img.shields.io/github/stars/Andrew-Velox/animfetch?label=stars&color=5cd5fb&style=flat-square)](https://github.com/Andrew-Velox/animfetch)
-[![license](https://img.shields.io/github/license/Andrew-Velox/animfetch?color=5cd5fb&style=flat-square)](LICENSE)
-[![platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-5cd5fb?style=flat-square)](https://github.com/Andrew-Velox/animfetch)
-[![issues](https://img.shields.io/github/issues/Andrew-Velox/animfetch?color=5cd5fb&style=flat-square)](https://github.com/Andrew-Velox/animfetch/issues)<!-- loc-start -->
+[![version](https://img.shields.io/github/v/release/Axenith/animfetch?color=5cd5fb&style=flat-square)](https://github.com/Axenith/animfetch/releases)
+[![stars](https://img.shields.io/github/stars/Axenith/animfetch?label=stars&color=5cd5fb&style=flat-square)](https://github.com/Axenith/animfetch)
+[![license](https://img.shields.io/github/license/Axenith/animfetch?color=5cd5fb&style=flat-square)](LICENSE)
+[![platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-5cd5fb?style=flat-square)](https://github.com/Axenith/animfetch)
+[![issues](https://img.shields.io/github/issues/Axenith/animfetch?color=5cd5fb&style=flat-square)](https://github.com/Axenith/animfetch/issues)<!-- loc-start -->
 <!-- ![Lines of Rust](https://img.shields.io/badge/lines_of_Rust-4307-orange?style=flat-square) -->
 
 <!-- loc-end -->
@@ -45,14 +45,14 @@ Nix / NixOS:
 Run without installing:
 
 ```sh
-nix run github:Andrew-Velox/animfetch
+nix run github:Axenith/animfetch
 ```
 
 Or add animfetch to your own `flake.nix`:
 
 ```nix
 {
-  inputs.animfetch.url = "github:Andrew-Velox/animfetch";
+  inputs.animfetch.url = "github:Axenith/animfetch";
 }
 ```
 
@@ -75,7 +75,7 @@ home.packages = [
 Any Linux or macOS, prebuilt binary, no Rust needed:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Andrew-Velox/animfetch/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Axenith/animfetch/main/install.sh | sh
 ```
 
 Goes to `~/.local/bin`, or `/usr/local/bin` as root; `ANIMFETCH_BINDIR`
@@ -85,10 +85,10 @@ new; if something looks off there, please open an issue.
 From source, with Rust 1.88 or newer:
 
 ```sh
-cargo install --locked --git https://github.com/Andrew-Velox/animfetch
+cargo install --locked --git https://github.com/Axenith/animfetch
 ```
 
-[releases]: https://github.com/Andrew-Velox/animfetch/releases/latest
+[releases]: https://github.com/Axenith/animfetch/releases/latest
 
 ## Usage
 

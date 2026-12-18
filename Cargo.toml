@@ -6,7 +6,7 @@ edition = "2024"
 # older toolchain fails with a version error rather than a syntax one. The
 # README tells people 1.88, and this is what enforces it.
 rust-version = "1.88"
-repository = "https://github.com/Andrew-Velox/animfetch"
+repository = "https://github.com/Axenith/animfetch"
 
 [[bin]]
 name = "animfetch"

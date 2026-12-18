@@ -55,13 +55,13 @@ conventional-commit prefixes since the previous tag. Commits without a
 ## 3. Check the release
 
 ```sh
-curl -fsSL https://github.com/Andrew-Velox/animfetch/releases/download/vX.Y.Z/SHA256SUMS
+curl -fsSL https://github.com/Axenith/animfetch/releases/download/vX.Y.Z/SHA256SUMS
 ```
 
 Four lines means all four targets published. The real end-to-end check:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Andrew-Velox/animfetch/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Axenith/animfetch/main/install.sh | sh
 animfetch --version
 ```
 
