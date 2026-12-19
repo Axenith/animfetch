@@ -138,7 +138,7 @@ fn packages() -> Option<String> {
         }
     }
 
-    // Vylen Linux: one directory per installed package.
+    // Vylen Linux: one file per installed package.
     if let Ok(entries) = fs::read_dir("/var/lib/emerald/db") {
         let n = entries.filter_map(Result::ok).count();
         if n > 0 {
